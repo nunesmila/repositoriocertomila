@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*
+body {
+    font-family: Arial, sans-serif;
+    color: #ffffff;
+    line-height: 1.6;
+}*/
+
+
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 10vh;
+    background: rgba(243, 167, 167, 0.897);
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    z-index: 10;
+}
+
+header h1 {
+    font-size: 1.5em;
+    color: black;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: none;
+}
+
+.principal {
+    background-image: url(./img/pilates2\ \(1\).jpg);
+    height: 100vh;
+    background-repeat: no-repeat;
+    /* a imagem NÃO se repete */
+    background-position: center;
+    /* centraliza a imagem na tela */
+    background-size: cover;
+    /* faz a imagem cobrir toda a área sem distorcer */
+    display: flex;
+    /* ativa o modo Flexbox  */
+    flex-direction: column;
+    /* coloca os itens um embaixo do outro */
+    justify-content: center;
+    /* centraliza os itens verticalmente no meio da tela */
+    align-items: center;
+    /* centraliza os itens horizontalmente */
+    text-align: center;
+    /* centraliza o texto dentro dos elementos */
+
+}
+
+.principal h2 {
+    font-size: 3em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+  }
+
+.principal p {
+    font-size: 1.5em;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+}
+
+section {
+    padding: 80px 40px;
+ max-width: 100%;
+    margin: auto;
+    background-color: rgba(243, 167, 167, 0.897);
+    /*  background: radial-gradient(circle, #47bbff, #89e6f7, #739ff0);*/
+    color: black;
+}
+
+section p {
+    font-size: 20px;
+}
+
+section h1 {
+    color: rgb(0, 0, 0);
+    font-size: 2em;
+    font-size: 40px;
+}
+
+#exercícios, #sobre{
+     background-color: #fff;
+     
+}
+
+footer {
+    background: black;
+  /*  color: rgba(240, 128, 128, 0.897);*/
+  color: #fff;
+    text-align: center;
+    padding: 30px;
+    font-size: 1.8em;
+    height: 8vh;
+}
+
+#benefícios,#metas{
+        max-width: 100%;
+           background-color: rgba(248, 209, 209, 0.897);
+           padding: 80px 300px;
+}
+
+#saibaMais,#exercícios, #sobre{
+    max-width: 100%;
+    background-color: #fff;
+    padding: 80px 300px;
+}
+
+    section #sobre {
+      margin: 0;
+      padding: 40px 20px;
+      font-family: "Poppins", sans-serif;
+      background-color: #fff5f8;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: #5a4a4a;
+    }
+
+    h1 {
+      color: #f0b2bc;
+      margin-bottom: 30px;
+      font-size: 24px;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .card {
+      background-color: #ffe6ef;
+      border-radius: 16px;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+      width: 260px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+    }
+
+    .icon {
+      font-size: 32px;
+      margin-bottom: 10px;
+      color: #e46b71;
+    }
+
+    h2 {
+      font-size: 18px;
+      margin-bottom: 8px;
+      color: #d15c62;
+    }
+
+    p {
+      font-size: 14px;
+      color: #5c4c4c;
+      line-height: 1.4;
+    }
+
+    #saibaMais iframe{
+      align-items: center;
+      margin-left: 300px;
+      border: solid 20px rgba(243, 167, 167, 0.918);
+      margin-top: 30px;
+      border-radius: 20px;
+    }
+ 
